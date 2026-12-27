@@ -2,7 +2,7 @@
 
 ## Info:  
 The classic Tic Tac Toe game in GeoGebra  
-Play against an AI!
+Play against an AI!  
 Made for the Hack Club event [Wrong tool](https://wrong.hackclub.com)  
 This project was a fun experience and now I can play EVEN MORE games in my math class without going to other websites.  
 **Check out [Mastermind in GeoGebra](https://github.com/suklaasukkulayt/mastermind_geogebra)!**
